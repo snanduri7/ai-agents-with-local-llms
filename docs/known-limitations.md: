@@ -1,0 +1,6 @@
+    * read-only only
+    * no shell execution
+    * no file modification
+    * no git automation yet
+    * no token metrics yet
+    * no streaming yet
