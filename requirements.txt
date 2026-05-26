@@ -1,0 +1,5 @@
+openai
+fastmcp
+requests
+rich
+python-dotenv
