@@ -175,6 +175,17 @@ or:
 ```bash
 python main.py
 ```
+## Running V6 Orchestration
+
+See:
+
+```text
+
+docs/v6-orchestration.md
+
+```
+
+for complete setup and execution instructions.
 
 ---
 

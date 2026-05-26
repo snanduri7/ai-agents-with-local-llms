@@ -233,6 +233,22 @@ NOT SAFE YET:
 
     input("\nPress Enter to continue...")
 
+def show_v6_guide():
+    clear_screen()
+    guide_path = "docs/v6-orchestration.md"
+
+    if not os.path.exists(guide_path):
+        console.print(
+            f"\nGuide not found: {guide_path}\n",
+            style="bold red"
+        )
+        input("Press Enter to continue...")
+        return
+
+    with open(guide_path, "r") as file:
+        content = file.read()
+    console.print(content)
+    input("\nPress Enter to continue...")
 
 def main():
     while True:
@@ -243,8 +259,9 @@ def main():
 1. Setup Instructions
 2. List Examples
 3. MCP Server Instructions
-4. Safety Guidelines
-5. Exit
+4. V6 Orchestration Guide
+5. Safety Guidelines
+6. Exit
             """,
             title="LOCAL AI AGENTS LEARNING LAB"
         ))
@@ -261,9 +278,12 @@ def main():
             show_mcp_instructions()
 
         elif choice == "4":
-            show_safety_guidelines()
+            show_v6_guide()
 
         elif choice == "5":
+            show_safety_guidelines()
+
+        elif choice == "6":
             break
 
 
