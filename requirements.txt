@@ -3,3 +3,4 @@ fastmcp
 requests
 rich
 python-dotenv
+transformers

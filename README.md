@@ -32,6 +32,7 @@ This repository teaches AI engineering progressively using:
 | V4 | Repo Workflows |
 | V5 | MCP Integration |
 | V6 | Tool Orchestration |
+| V7 | Streaming + Observability |
 
 ---
 

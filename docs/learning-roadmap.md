@@ -23,3 +23,13 @@
 ## V6
 - orchestration
 - multi-tool workflows
+
+## V7
+- streaming responses
+- first-token latency
+- MCP tool timing
+- model timing
+- prompt token counting
+- output token counting
+- context window utilization
+- over-context prompt visibility

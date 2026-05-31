@@ -64,6 +64,18 @@ EXAMPLES = {
             "MCP server running",
             "Project repository available"
         ]
+    },
+    "7": {
+        "name": "local_agent_v7_observability.py",
+        "path": "agents/local_agent_v7_observability.py",
+        "learning": "Streaming, observability, token metrics, and context-window analysis",
+        "architecture": "User -> Orchestrator -> MCP Tools -> Metrics Collector -> Streaming LLM",
+        "requirements": [
+            "MCP server running",
+            "qwen3-coder:30b installed",
+            "transformers installed",
+            "Qwen tokenizer available"
+        ]  
     }
 }
 
@@ -175,13 +187,13 @@ def show_examples():
         for key, value in EXAMPLES.items():
             table.add_row(key, value["name"], value["learning"])
 
-        table.add_row("7", "Back", "Return to main menu")
+        table.add_row("8", "Back", "Return to main menu")
 
         console.print(table)
 
         choice = input("\nSelect example: ").strip()
 
-        if choice == "7":
+        if choice == "8":
             break
 
         if choice in EXAMPLES:
